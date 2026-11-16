@@ -1,0 +1,395 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: sans-serif;
+    line-height: 1.6;
+
+    background-color:#140e0a;
+}
+
+section {
+    padding: 40px 20px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.cabecario {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    border-bottom: 1px solid #704f39;
+}
+
+nav {
+    display: flex;
+    gap: 100px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #b8825e;
+    
+}
+
+.sobre {
+    display: grid;
+    grid-template-columns: 1fr 1fr;   
+    grid-template-rows: auto auto;    
+    column-gap: 40px;
+    align-items: center;
+
+    margin-bottom: 130px;
+}
+
+.texto-sobre {
+    grid-column: 1;
+    grid-row: 1;
+    color: #b8825e ;
+}
+
+.botao-sobre {
+    display: flex;
+    justify-content: center;
+    grid-column: 1;
+    grid-row: 2;
+}
+
+.botao-sobre a {
+    padding: 20px;
+    border: solid, #b8825e;
+    border-radius: 50px;
+
+    color: #b8825e;
+    text-decoration: none;
+}
+
+.foto-sobre {
+    grid-column: 2;
+    grid-row: 1 / span 2;   
+    justify-self: center;
+}
+
+.foto-sobre img {
+    width: 500px; 
+    aspect-ratio: 1/1;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 50%; 
+    border: #443023, solid;
+}
+
+.projetos {
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Centraliza todos os filhos horizontalmente (grid e o link) */
+    margin-bottom: 130px;
+}
+
+.titulo-projetos {
+    display: flex;
+    justify-content: center;
+
+    margin: 50px;
+    color: #b8825e;
+    font-size: 30px;
+}
+
+.projetos-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 24px;
+}
+
+.projetos-grid article {
+    display: flex;
+    flex-direction: column;     
+    background-color: #140e0a;         
+    border-radius: 12px;
+    overflow: hidden;           
+    box-shadow: 0 4px 12px #443023;
+}
+
+.projetos-grid article img {
+    width: 100%;
+    aspect-ratio: 16 / 9;       
+    object-fit: cover;         
+    display: block;
+}
+
+.projetos-grid article h3,
+.projetos-grid article p,
+.projetos-grid article a {
+    margin: 12px 16px;          
+}
+
+.projeto-botao { 
+    padding: 10px;         
+    align-self: center;
+    
+    text-decoration: none;
+    color:#b8825e;
+    border: solid, #b8825e;
+    border-radius: 50px;
+}
+
+.projetos-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 24px;
+}
+
+/* Estiliza e posiciona o link ocupando a largura total e centralizando o conteúdo */
+.acessar-pro {
+    grid-column: 1 / -1; /* Faz o link ocupar da primeira até a última coluna do grid */
+    justify-self: center; /* Centraliza ele horizontalmente no meio da tela */
+    margin-top: 30px;    /* Dá um espaço em relação aos cards de cima */
+    
+    text-decoration: none;
+    color: #b8825e;
+}
+
+.acessar-pro:hover {
+    text-decoration: underline; /* Opcional: um destaque ao passar o mouse */
+}
+
+
+.projetos,
+.titulo-hab,
+.contato {
+    width: 100%;
+    max-width: 1100px;   /* mesma largura máxima nas duas */     /* centraliza o bloco na página */
+    text-align: center;  /* centraliza o título e o texto */
+    color: #b8825e;
+}
+
+.titulo-hab {
+    font-size: 30px;
+}
+
+.habilidades {
+    margin-bottom: 130px;
+}
+
+.habilidade-coluna h3 {
+    color: #6d4c35;
+}
+
+/*==========começo dos pequenos icones =============*/
+
+
+#js {
+    padding: 10px;
+    border-radius: 50px;
+    background-color: #816e1a;
+    color: #e7e5e3;
+
+    text-decoration: none;
+    list-style-type: none;
+
+}
+
+#html {
+    padding: 10px;
+    border-radius: 50px;
+    background-color: #81481a;
+    color: #e7e5e3;
+
+    text-decoration: none;
+    list-style-type: none;
+
+}
+
+#css {
+    padding: 10px;
+    border-radius: 50px;
+    background-color: #1a3681;
+    color: #e7e5e3;
+
+    text-decoration: none;
+    list-style-type: none;
+
+}
+
+#sql {
+    padding: 10px;
+    border-radius: 50px;
+    background-color: #1a8170;
+    color: #e7e5e3;
+
+    text-decoration: none;
+    list-style-type: none;
+
+}
+
+#php {
+    padding: 10px;
+    border-radius: 50px;
+    background-color: #701a81;
+    color: #e7e5e3;
+
+    text-decoration: none;
+    list-style-type: none;
+
+}
+
+#mongo {
+    padding: 10px;
+    border-radius: 50px;
+    background-color: #13410d;
+    color: #e7e5e3;
+
+    text-decoration: none;
+    list-style-type: none;
+
+}
+
+#node {
+    padding: 10px;
+    border-radius: 50px;
+    background-color: #227018;
+    color: #e7e5e3;
+
+    text-decoration: none;
+    list-style-type: none;
+
+}
+
+#react {
+    padding: 10px;
+    border-radius: 50px;
+    background-color: #3f79a8;
+    color: #e7e5e3;
+
+    text-decoration: none;
+    list-style-type: none;
+
+}
+
+#vs {
+    padding: 10px;
+    border-radius: 50px;
+    background-color: #151399;
+    color: #e7e5e3;
+
+    text-decoration: none;
+    list-style-type: none;
+
+}
+
+#gith {
+    padding: 10px;
+    border-radius: 50px;
+    background-color: #372149;
+    color: #e7e5e3;
+
+    text-decoration: none;
+    list-style-type: none;
+
+}
+
+/*==========fim dos pequenos icones =============*/
+
+.ling {
+    display: flex;
+    justify-content: left;
+}
+
+.ling li {
+    margin: 20px
+}
+
+.frame {
+    display: flex;
+    justify-content: left;
+}
+
+.frame li {
+    margin: 20px
+}
+
+.ferra {
+    display: flex;
+    justify-content: left;
+}
+
+.ferra li {
+    margin: 20px
+}
+
+.contato {
+    display: grid;
+    grid-template-columns: 1fr 1fr;  /* duas colunas */
+    gap: 24px 80px;
+    margin-bottom: 130px;                  /* 24px entre linhas, 80px entre colunas */
+}
+
+.contato h2,
+.cont-email {
+    grid-column: 1 / -1;  /* ocupa a largura toda (as duas colunas) */
+}
+
+footer {
+    display: flex;
+    justify-content: center;
+}
+
+.contato h2 {
+    font-size: 30px;
+}
+
+.cont-lin h3 {
+    color: #485e9b;
+    font-size: 30px;
+    
+    margin: 20px;
+}
+.cont-lin a {
+    padding: 10px;
+    text-decoration: none;
+    color: #b8825e;
+    
+    border: solid #b8825e;
+    border-radius: 50px;
+}
+
+.cont-git h3 {
+    color: #8f5fb6;
+    font-size: 30px;
+
+    margin: 20px;
+}
+
+.cont-git a {
+    padding: 10px;
+    text-decoration: none;
+    color: #b8825e;
+    
+    border: solid #b8825e;
+    border-radius: 50px;
+}
+
+.cont-email h3 {
+    color: #aa3434;
+    font-size: 30px;
+
+    margin: 20px;
+}
+
+.cont-email a {
+    padding: 10px;
+    text-decoration: none;
+    color: #b8825e;
+    
+    border: solid #b8825e;
+    border-radius: 50px;
+}
+
+footer h4 {
+    color: #b8825e;
+}
